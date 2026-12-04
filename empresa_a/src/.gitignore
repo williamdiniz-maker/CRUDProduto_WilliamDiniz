@@ -1,0 +1,5 @@
+# Arquivo com a senha do MySQL:
+db.properties
+# Arquivos gerados no compilacao
+bin/
+*.class
